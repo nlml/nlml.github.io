@@ -1,27 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260">
-  <title>Video frames aligned with an audio waveform</title>
-  <defs>
-    <linearGradient id="sky" x2="0" y2="1">
-      <stop stop-color="#4076a7"/><stop offset="1" stop-color="#a8e6eb"/>
-    </linearGradient>
-    <g id="frame">
-      <rect width="118" height="86" rx="5" fill="url(#sky)"/>
-      <path d="M0 71L36 37 75 72 94 54 118 73V86H0Z" fill="#245675"/>
-      <path d="M0 73L27 61 55 74 83 66 118 77V86H0Z" fill="#143750"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="130" viewBox="0 0 280 130">
+  <title>Visual cue detection: linear evaluation AUROC</title>
+  <desc>Terbouche et al., IEEE Access (2022), Table 5. Data from doi:10.1109/ACCESS.2022.3164745, CC BY 4.0. Each row compares ImageNet pretraining with audio-visual correspondence plus future prediction.</desc>
+  <rect width="280" height="130" fill="#f8fafc"/>
+  <g font-family="Arial, sans-serif" font-size="10.5" fill="#24354b">
+    <text x="10" y="16" font-weight="bold">AUROC</text>
+    <circle cx="100" cy="12" r="4" fill="#dc601f"/>
+    <text x="109" y="16">ImageNet</text>
+    <circle cx="191" cy="12" r="4" fill="#3056c9"/>
+    <text x="200" y="16">AVC-FP</text>
+    <path d="M10 23H270 M91 29V110 M131 29V110 M171 29V110 M211 29V110 M251 29V110" stroke="#dce3ee"/>
+    <g text-anchor="middle" fill="#50617a">
+      <text x="91" y="124">0.5</text>
+      <text x="131" y="124">0.6</text>
+      <text x="171" y="124">0.7</text>
+      <text x="211" y="124">0.8</text>
+      <text x="251" y="124">0.9</text>
     </g>
-    <path id="wave" d="M0 0h8m6-6v12m9-19v26m9-38v50m9-61v72m9-55v38m9-27v16m9-24v32m9-43v54m9-38v22m9-16v10m9-8v6m9-3h7"/>
-  </defs>
-  <rect width="560" height="260" fill="#10273f"/>
-  <g transform="translate(17 33)" fill="#ffd18a">
-    <use href="#frame"/><circle cx="23" cy="24" r="11"/>
-    <use href="#frame" x="136"/><circle cx="181" cy="21" r="11"/>
-    <use href="#frame" x="272"/><circle cx="340" cy="24" r="11"/>
-    <use href="#frame" x="408"/><circle cx="498" cy="33" r="11"/>
+    <g transform="translate(0 35)">
+      <title>Damage marker: 0.7485 to 0.9092</title>
+      <text x="10" y="3.5">Damage marker</text>
+      <path d="M190.40 0H254.68" stroke="#a2b5df" stroke-width="3"/>
+      <circle cx="190.40" r="3.8" fill="#dc601f"/>
+      <circle cx="254.68" r="3.8" fill="#3056c9"/>
+    </g>
+    <g transform="translate(0 49)">
+      <title>Damage FX: 0.8120 to 0.8440</title>
+      <text x="10" y="3.5">Damage FX</text>
+      <path d="M215.80 0H228.60" stroke="#a2b5df" stroke-width="3"/>
+      <circle cx="215.80" r="3.8" fill="#dc601f"/>
+      <circle cx="228.60" r="3.8" fill="#3056c9"/>
+    </g>
+    <g transform="translate(0 63)">
+      <title>Hit marker: 0.6880 to 0.8708</title>
+      <text x="10" y="3.5">Hit marker</text>
+      <path d="M166.20 0H239.32" stroke="#a2b5df" stroke-width="3"/>
+      <circle cx="166.20" r="3.8" fill="#dc601f"/>
+      <circle cx="239.32" r="3.8" fill="#3056c9"/>
+    </g>
+    <g transform="translate(0 77)">
+      <title>Health bar: 0.5679 to 0.8784</title>
+      <text x="10" y="3.5">Health bar</text>
+      <path d="M118.16 0H242.36" stroke="#a2b5df" stroke-width="3"/>
+      <circle cx="118.16" r="3.8" fill="#dc601f"/>
+      <circle cx="242.36" r="3.8" fill="#3056c9"/>
+    </g>
+    <g transform="translate(0 91)">
+      <title>Knockdown: 0.6823 to 0.8425</title>
+      <text x="10" y="3.5">Knockdown</text>
+      <path d="M163.92 0H228.00" stroke="#a2b5df" stroke-width="3"/>
+      <circle cx="163.92" r="3.8" fill="#dc601f"/>
+      <circle cx="228.00" r="3.8" fill="#3056c9"/>
+    </g>
+    <g transform="translate(0 105)">
+      <title>Kill banner: 0.6711 to 0.9152</title>
+      <text x="10" y="3.5">Kill banner</text>
+      <path d="M159.44 0H257.08" stroke="#a2b5df" stroke-width="3"/>
+      <circle cx="159.44" r="3.8" fill="#dc601f"/>
+      <circle cx="257.08" r="3.8" fill="#3056c9"/>
+    </g>
   </g>
-  <path d="M0 181H560" stroke="#46718b" stroke-width="2"/>
-  <g transform="translate(17 181)" stroke="#72d9d1" stroke-linecap="round" stroke-width="5">
-    <use href="#wave"/><use href="#wave" transform="translate(254) scale(-1 .67)"/>
-    <use href="#wave" transform="translate(272) scale(1 1.25)"/><use href="#wave" transform="translate(526) scale(-1 .8)"/>
-  </g>
-  <path d="M280 17V243" stroke="#ffd18a" stroke-width="3"/>
 </svg>

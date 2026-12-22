@@ -152,7 +152,7 @@ classes:
   </div>
   <div class="publication-entry__right">
     <a href="https://doi.org/10.1109/ACCESS.2022.3164745" class="publication-entry__thumb" target="_blank" rel="noopener noreferrer">
-      <img src="/images/publications/audio-visual.svg" alt="Video frames aligned with an audio waveform" loading="lazy">
+      <img src="/images/publications/audio-visual.svg" style="height: auto" alt="Linear evaluation across six visual cues: mean AUROC rose from 0.695 with ImageNet to 0.877 with AVC-FP" loading="lazy">
     </a>
     <div class="publication-entry__actions">
       <a href="https://doi.org/10.1109/ACCESS.2022.3164745" class="btn btn--danger btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-file-text-o" aria-hidden="true"></i> Paper</a>

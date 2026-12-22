@@ -54,6 +54,28 @@ classes:
 <div class="publication-entry">
   <div class="publication-entry__content">
     <div class="publication-entry__title">
+      ViDS: Video Diffusion Shader using 3D Face Tracking
+    </div>
+    <div class="publication-entry__meta">
+      Wenbo Ji, Davide Davoli, Zhe Chen, <strong>Liam Schoneveld</strong>, Matthias Nießner, Jiapeng Tang
+      <br>
+      <span class="publication-entry__venue">arXiv preprint (2026)</span>
+    </div>
+  </div>
+  <div class="publication-entry__right">
+    <a href="https://fusheng-ji.github.io/ViDS/" class="publication-entry__thumb" target="_blank" rel="noopener noreferrer">
+      <img src="/images/publications/vids.jpg" alt="ViDS portrait animation examples" loading="lazy">
+    </a>
+    <div class="publication-entry__actions">
+      <a href="https://fusheng-ji.github.io/ViDS/" class="btn btn--primary btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-globe" aria-hidden="true"></i> Project Page</a>
+      <a href="https://arxiv.org/pdf/2607.24124" class="btn btn--danger btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-file-pdf-o" aria-hidden="true"></i> PDF</a>
+    </div>
+  </div>
+</div>
+
+<div class="publication-entry">
+  <div class="publication-entry__content">
+    <div class="publication-entry__title">
       SHeaP: Self-Supervised Head Geometry Predictor Learned via 2D Gaussians
     </div>
     <div class="publication-entry__meta">
@@ -113,6 +135,27 @@ classes:
     <div class="publication-entry__actions">
       <a href="https://shenhanqian.github.io/gaussian-avatars" class="btn btn--primary btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-globe" aria-hidden="true"></i> Project Page</a>
       <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Qian_GaussianAvatars_Photorealistic_Head_Avatars_with_Rigged_3D_Gaussians_CVPR_2024_paper.pdf" class="btn btn--danger btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-file-pdf-o" aria-hidden="true"></i> PDF</a>
+    </div>
+  </div>
+</div>
+
+<div class="publication-entry">
+  <div class="publication-entry__content">
+    <div class="publication-entry__title">
+      Comparing Learning Methodologies for Self-Supervised Audio-Visual Representation Learning
+    </div>
+    <div class="publication-entry__meta">
+      Hacene Terbouche, <strong>Liam Schoneveld</strong>, Oisin Benson, Alice Othmani
+      <br>
+      <span class="publication-entry__venue">IEEE Access (2022)</span>
+    </div>
+  </div>
+  <div class="publication-entry__right">
+    <a href="https://doi.org/10.1109/ACCESS.2022.3164745" class="publication-entry__thumb" target="_blank" rel="noopener noreferrer">
+      <img src="/images/publications/audio-visual.svg" alt="Video frames aligned with an audio waveform" loading="lazy">
+    </a>
+    <div class="publication-entry__actions">
+      <a href="https://doi.org/10.1109/ACCESS.2022.3164745" class="btn btn--danger btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-file-text-o" aria-hidden="true"></i> Paper</a>
     </div>
   </div>
 </div>

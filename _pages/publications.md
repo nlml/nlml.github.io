@@ -10,6 +10,29 @@ classes:
 <div class="publication-entry">
   <div class="publication-entry__content">
     <div class="publication-entry__title">
+      Video Diffusion Avatars: Taming Video Diffusion Models into Controllable 3D Avatars
+    </div>
+    <div class="publication-entry__meta">
+      Simon Giebenhain, Tobias Kirschstein, <strong>Liam Schoneveld</strong>, Davide Davoli, Zhe Chen, Matthias Nießner
+      <br>
+      <span class="publication-entry__venue">ICLR 2027</span>
+    </div>
+  </div>
+  <div class="publication-entry__right">
+    <a href="https://simongiebenhain.github.io/video-diffusion-avatars/" class="publication-entry__thumb" target="_blank" rel="noopener noreferrer">
+      <img src="/images/publications/video-diffusion-avatars.jpg" alt="Video Diffusion Avatars project preview" loading="lazy">
+    </a>
+    <div class="publication-entry__actions">
+      <a href="https://simongiebenhain.github.io/video-diffusion-avatars/" class="btn btn--primary btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-globe" aria-hidden="true"></i> Project Page</a>
+      <a href="https://arxiv.org/pdf/2610.23772" class="btn btn--danger btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-file-pdf-o" aria-hidden="true"></i> PDF</a>
+      <a href="https://github.com/SimonGiebenhain/video-diffusion-avatars/" class="btn btn--inverse btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-github" aria-hidden="true"></i> Code</a>
+    </div>
+  </div>
+</div>
+
+<div class="publication-entry">
+  <div class="publication-entry__content">
+    <div class="publication-entry__title">
       Pix2NPHM: Learning to Regress NPHM Reconstructions From a Single Image
     </div>
     <div class="publication-entry__meta">

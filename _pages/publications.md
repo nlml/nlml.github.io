@@ -25,7 +25,6 @@ classes:
     <div class="publication-entry__actions">
       <a href="https://simongiebenhain.github.io/video-diffusion-avatars/" class="btn btn--primary btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-globe" aria-hidden="true"></i> Project Page</a>
       <a href="https://arxiv.org/pdf/2610.23772" class="btn btn--danger btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-file-pdf-o" aria-hidden="true"></i> PDF</a>
-      <a href="https://github.com/SimonGiebenhain/video-diffusion-avatars/" class="btn btn--inverse btn--small" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-github" aria-hidden="true"></i> Code</a>
     </div>
   </div>
 </div>
